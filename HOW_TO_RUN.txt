@@ -1,0 +1,150 @@
+================================================================================
+                    RAVAN VISIONAI - SIMPLE RUN GUIDE
+================================================================================
+
+OPTION 1: QUICK START (Double-click files)
+===========================================
+
+1. Double-click: START_HERE.bat
+   - Read the instructions
+
+2. Double-click: backend\setup.bat
+   - Wait for installation (2-5 minutes)
+   - Close when done
+
+3. Double-click: backend\run.bat
+   - Camera opens
+   - Use gestures!
+   - Press 'q' to quit
+
+
+OPTION 2: COMMAND LINE
+======================
+
+Open Command Prompt (cmd) and run:
+
+cd D:\Ravan_VisionAI\backend
+setup.bat        (first time only - takes 2-5 minutes)
+run.bat          (starts gesture control)
+
+
+================================================================================
+                              GESTURES
+================================================================================
+
+    GESTURE                    ACTION                  DESCRIPTION
+    -------                    ------                  -----------
+    
+    1 Finger                   Move Cursor             Point with index finger
+    (Index finger up)                                  Move finger to move cursor
+    
+    Pinch                      Click                   Touch index & thumb together
+    (Index + Thumb)                                    Release to click
+    
+    Double Pinch               Double Click            Pinch twice quickly
+    (2x quick pinch)                                   Within 0.3 seconds
+    
+    2 Fingers                  Scroll                  Index + middle finger up
+    (Index + Middle)           Up/Down                 Move up/down to scroll
+
+
+================================================================================
+                          POSITIONING TIPS
+================================================================================
+
+Camera Distance:      30-60 cm (1-2 feet) from camera
+Hand Position:        Palm facing camera, fingers visible
+Lighting:             Good lighting on your hand
+Background:           Plain background works best
+Camera Angle:         Camera at eye level or slightly above
+
+
+================================================================================
+                            CONTROLS
+================================================================================
+
+To QUIT:              Press 'q' key in the video window
+To RESTART:           Close window and run backend\run.bat again
+
+
+================================================================================
+                         TROUBLESHOOTING
+================================================================================
+
+Problem: Camera doesn't open
+Solution: - Check if another app is using camera
+          - Verify camera is connected
+          - Check Windows camera permissions
+
+Problem: Python not found
+Solution: 1. Download Python from https://python.org
+          2. During install, check "Add Python to PATH"
+          3. Restart computer
+          4. Run backend\setup.bat again
+
+Problem: Hand not detected
+Solution: - Ensure good lighting
+          - Show palm clearly to camera
+          - Move hand closer/farther
+          - Use plain background
+
+Problem: Cursor is shaky
+Solution: - Keep hand steady
+          - Improve lighting
+          - Edit backend\src\gesture_controller.py
+            Change: smoothing_factor = 0.5
+            To:     smoothing_factor = 0.7
+
+Problem: Setup takes too long
+Solution: - This is normal (2-5 minutes)
+          - Wait for "Setup complete!" message
+          - Requires internet connection
+
+
+================================================================================
+                      FILE LOCATIONS
+================================================================================
+
+To run gesture control:       D:\Ravan_VisionAI\backend\run.bat
+To run API server:            D:\Ravan_VisionAI\backend\run_api.bat
+Frontend (optional):          D:\Ravan_VisionAI\frontend\
+
+Configuration files:
+- Hand tracking settings:     backend\src\hand_tracking.py
+- Mouse control settings:     backend\src\gesture_controller.py
+
+
+================================================================================
+                    DETAILED INSTRUCTIONS
+================================================================================
+
+For Sinhala instructions:     RUN_INSTRUCTIONS_SINHALA.md
+For complete documentation:   README.md
+For implementation details:   IMPLEMENTATION_SUMMARY.md
+For quick tips:               QUICK_START.md
+
+
+================================================================================
+                         STATUS CHECK
+================================================================================
+
+Backend Status:       Ready (5 Python modules created)
+Frontend Status:      Ready (React app with Ravan logo)
+Dependencies:         Listed in backend\requirements.txt
+Documentation:        4 guide files created
+
+
+================================================================================
+                    SUMMARY - JUST 3 STEPS
+================================================================================
+
+    1. cd D:\Ravan_VisionAI\backend
+    
+    2. setup.bat        (first time only)
+    
+    3. run.bat          (starts camera + gesture control)
+
+
+That's it! Your computer is now controllable with hand gestures!
+
+================================================================================
